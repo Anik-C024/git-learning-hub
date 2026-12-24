@@ -1,11 +1,4 @@
-#include <iostream>
-#include <vector>
-#include <algorithm>
-#include <string>
-#include <utility>
-#include <map>
-#include <cmath>
-using ll = long long;
+#include <bits/stdc++.h>
 using namespace std;
 
 int main() {
